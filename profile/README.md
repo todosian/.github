@@ -8,8 +8,6 @@ Privacy-first, local-first tools for managing tasks stored as plain Markdown fil
 
 ### Todosian / 2026
 
-[![Todosian Preview](https://raw.githubusercontent.com/todosian/todosian-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpeg)](https://github.com/todosian/todosian-app)
-
 **Todosian** is a minimalist, local-first Android todo app that works directly with Markdown files inside your Obsidian vault (or any synced folder).
 
 Built with Jetpack Compose and Material 3. Reads and writes your `.md` files via Storage Access Framework, with no database import, account, or analytics.
@@ -31,8 +29,6 @@ Built with Jetpack Compose and Material 3. Reads and writes your `.md` files via
 ---
 
 ### Todosian Website
-
-[![Todosian Website](https://raw.githubusercontent.com/todosian/todosian-web/main/public/screenshots/1.jpeg)](https://todosian.ismailtiryaki.dev)
 
 Marketing site for Todosian. Single-page React + Vite app following Material 3 Expressive design language.
 
