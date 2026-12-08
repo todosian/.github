@@ -2,21 +2,21 @@
 
 [Website](https://todosian.ismailtiryaki.dev) · [F-Droid](https://f-droid.org/packages/com.isotjs.todosian/)
 
-Privacy-first, local-first tools for managing tasks stored as plain Markdown files — no accounts, no tracking, no cloud required.
+Privacy-first, local-first tools for managing tasks stored as plain Markdown files, with no accounts, tracking, or cloud required.
 
 ## Projects
 
 ### Todosian / 2026
 
-[![Todosian Preview](https://raw.githubusercontent.com/todosian/todosian-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png)](https://github.com/todosian/todosian-app)
+[![Todosian Preview](https://raw.githubusercontent.com/todosian/todosian-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpeg)](https://github.com/todosian/todosian-app)
 
 **Todosian** is a minimalist, local-first Android todo app that works directly with Markdown files inside your Obsidian vault (or any synced folder).
 
-Built with Jetpack Compose and Material 3. Reads and writes your `.md` files via Storage Access Framework — no database import, no account, no analytics.
+Built with Jetpack Compose and Material 3. Reads and writes your `.md` files via Storage Access Framework, with no database import, account, or analytics.
 
 | Home | Category | Daily Focus | Settings |
 | - | - | - | - |
-| ![Home](https://raw.githubusercontent.com/todosian/todosian-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png) | ![Category](https://raw.githubusercontent.com/todosian/todosian-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png) | ![Focus](https://raw.githubusercontent.com/todosian/todosian-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png) | ![Settings](https://raw.githubusercontent.com/todosian/todosian-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png) |
+| ![Home](https://raw.githubusercontent.com/todosian/todosian-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpeg) | ![Category](https://raw.githubusercontent.com/todosian/todosian-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpeg) | ![Focus](https://raw.githubusercontent.com/todosian/todosian-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpeg) | ![Settings](https://raw.githubusercontent.com/todosian/todosian-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpeg) |
 
 **Key features**
 - Folder-based setup with persisted SAF permissions
@@ -32,7 +32,7 @@ Built with Jetpack Compose and Material 3. Reads and writes your `.md` files via
 
 ### Todosian Website
 
-[![Website](https://todosian.ismailtiryaki.dev)](https://todosian.ismailtiryaki.dev)
+[![Todosian Website](https://raw.githubusercontent.com/todosian/todosian-web/main/public/screenshots/1.jpeg)](https://todosian.ismailtiryaki.dev)
 
 Marketing site for Todosian. Single-page React + Vite app following Material 3 Expressive design language.
 
@@ -42,10 +42,20 @@ Marketing site for Todosian. Single-page React + Vite app following Material 3 E
 
 ## Philosophy
 
-- **Local-first** — Your Markdown files are the source of truth
-- **Privacy by design** — No network permission, no analytics, no accounts
-- **Minimal & focused** — Does one thing well and gets out of the way
-- **Open source** — Apache-2.0 (app) / GPL-3.0 (website)
+- **Local-first:** Your Markdown files are the source of truth
+- **Privacy by design:** No network permission, no analytics, no accounts
+- **Minimal & focused:** Does one thing well and gets out of the way
+- **Open source:** Apache-2.0 (app) / GPL-3.0 (website)
+
+---
+
+## AI Usage & Disclaimer
+
+Todosian was heavily co-developed with an AI agent as an experiment in building a native Kotlin app from scratch. The codebase has been audited for performance, privacy, and security standards, but it is provided "as is" without warranties of any kind.
+
+**Disclaimer:** Todosian modifies Markdown files directly. The repository owner assumes no liability for unintended data loss or file corruption. Use a reliable backup for your Obsidian vault, such as Git, Syncthing file versioning, or Obsidian Sync.
+
+**Trademark Disclaimer:** Todosian is an independent, open-source application and is not affiliated with, endorsed by, or sponsored by Obsidian or the developers of the Obsidian Tasks plugin.
 
 ---
 
